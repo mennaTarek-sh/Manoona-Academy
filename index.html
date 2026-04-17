@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="google" content="notranslate">
+<title>Manoona QA Academy | Home</title>
+
+<style>
+:root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --primary: #3b82f6;
+    --accent: #f59e0b;
+    --border: #e2e8f0;
+
+    --secondary: #3498db;
+    --success: #2ecc71;
+
+  
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    direction: rtl;
+    transition: 0.3s;
+    letter-spacing: 0.3px;
+}
+
+h1, h2, h3 {
+    letter-spacing: 0.5px;
+}
+
+header {
+    background: linear-gradient(135deg, #1e293b, #3b82f6);
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    border-bottom: 5px solid var(--accent);
+}
+
+/* NAV */
+.main-nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: -30px;
+    flex-wrap: wrap;
+}
+
+.nav-card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 12px;
+    width: 220px;
+    text-align: center;
+    border: 1px solid var(--border);
+    color: var(--text);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.nav-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* CONTAINER */
+.container {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 0 15px;
+}
+
+/* ACCORDION */
+.accordion {
+    background: var(--card);
+    color: var(--text);
+    cursor: pointer;
+    padding: 18px 25px;
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+.accordion:hover {
+    border-right: 5px solid var(--primary);
+}
+
+.panel {
+    padding: 25px;
+    display: none;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: none;
+    border-radius: 0 0 10px 10px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+}
+
+th {
+    background: var(--primary);
+    color: white;
+}
+
+td, th {
+    border: 1px solid var(--border);
+    padding: 10px;
+    text-align: center;
+    color: var(--text);
+}
+
+/* THINK BOX*/
+.thinking-box {
+    background: var(--think-bg);
+    border-right: 6px solid var(--think-border);
+    padding: 20px;
+    border-radius: 10px;
+} 
+
+/* FOOTER */
+footer {
+    background: var(--card);
+    color: var(--text);
+    border-top: 1px solid var(--border);
+}
+
+/* BUTTON */
+.theme-toggle {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    background: var(--primary);
+    color: white;
+    font-size: 20px;
+}
+
+/* PRINT */
+.print-btn {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+.landing-hero {
+    background: linear-gradient(135deg, #1e293b, #3b82f6);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 5px solid var(--accent);
+}
+/* تحسين الموبايل بدون لمس التصميم */
+@media (max-width: 768px) {
+    .nav-card {
+        width: 100%;
+    }
+
+    .main-nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    .container {
+        padding: 10px;
+    }
+}
+
+
+
+</style>
+
+<script>
+// Accordion
+document.addEventListener("DOMContentLoaded", function () {
+    let acc = document.getElementsByClassName("accordion");
+    for (let i = 0; i < acc.length; i++) {
+        acc[i].addEventListener("click", function () {
+            this.classList.toggle("active");
+            let panel = this.nextElementSibling;
+            panel.style.display = (panel.style.display === "block") ? "none" : "block";
+        });
+    }
+});
+
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+<!-- start-->
+<div class="landing-hero">
+
+    <div style="display: flex; align-items: center;">
+        <img src="logo.jpeg" alt="Manoona Academy Logo" 
+             style="height: 65px; width: 65px; 
+                    border-radius: 50%; 
+                    border: 3px solid #1abc9c; 
+                    object-fit: cover; 
+                    object-position: center 20%; 
+                    box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+    </div>
+
+    <h1>مرحباً بك في Manoona QA Academy 🚀</h1>
+    <p>بوابتك الاحترافية لتعلم اختبار البرمجيات من الصفر إلى الإتقان</p>
+</div>
+
+<div class="main-nav">
+    <a href="#manual-section" class="nav-card">
+        <div style="font-size: 40px;">📑</div>
+        <h3>Manual Testing</h3>
+        <p>أساسيات، تفكير، وتطبيق عملي</p>
+    </a>
+   <a href="#automation-section" class="nav-card">
+        <div style="font-size: 40px;">⚙️</div>
+        <h3>Automation</h3>
+        <p>Selenium, Java & Frameworks</p>
+    </a>
+    <a href="#api-section" class="nav-card" style="border-bottom: 4px solid #ff6c37;">
+        <div style="font-size: 40px;">🚀</div>
+        <h3>API Testing</h3>
+        <p>Postman & Automation</p>
+    </a>
+</div>
+<div class="tech-stack-simple" style="text-align: center; padding: 20px; background: rgba(0,0,0,0.05); border-radius: 15px; margin: 20px auto; max-width: 90%;">
+    <p style="margin-bottom: 15px; font-weight: bold; color: #555;">My Tech Stack:</p>
+    <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; font-size: 20px;">
+        <span title="Jira">🟦 Jira</span>
+        <span title="Selenium">🌐 Selenium</span>
+        <span title="Java">☕ Java</span>
+        <span title="Postman">🚀 Postman</span>
+        <span title="TestNG">📊 TestNG</span>
+        <span title="SQL">🗄️ SQL</span>
+        <span title="Jenkins">🏗️ Jenkins</span>
+    </div>
+</div>
+
+<div class="container" id="manual-section">
+
+    <h2 style="text-align: center; color: var(--primary);">قسم الاختبار اليدوي (Manual Testing)</h2>
+
+    <button class="accordion">1. رحلة البرنامج (SDLC) ورحلة الاختبار (STLC) <span>▼</span></button>
+    <div class="panel">
+        <p><b>SDLC:</b> إزاي البرنامج بيتبني (Planning -> Design -> Coding -> Testing -> Deployment).</p>
+        <p><b>STLC:</b> إزاي إحنا بنختبر (Requirement Analysis -> Test Planning -> Design -> Implementation -> Execution -> Closure).</p>
+    </div>
+    <button class="accordion">2. كيف يفكر الـ QA المحترف؟ (Mindset) <span>▼</span></button>
+    <div class="panel">
+        <div class="thinking-box">
+            <h3>من أين أبدأ؟</h3>
+            <ul>
+                <li><b>فهم المتطلبات (Requirements):</b> قبل الكود، لازم أعرف "المفروض" الموقع يعمل إيه.</li>
+                <li><b>التفكير النقدي:</b> لا أفترض أن كل شيء يعمل؛ أنا أبحث عن "لماذا قد يفشل هذا الزر؟".</li>
+                <li><b>تغطية الحالات (Test Coverage):</b> التأكد من تجربة الـ Positive (الاستخدام الصح) والـ Negative (إساءة الاستخدام أو الأخطاء).</li>
+                <li><b>الأولويات:</b> أختبر الوظائف الحيوية (مثل الدفع والتسجيل) أولاً قبل الألوان والخطوط.</li>
+                <li>
+    <b style="color: #2980b9;">تبني منهجية الـ Shift Left:</b> 
+    الاختبار يبدأ من أقصى اليسار (بداية المشروع) عن طريق مراجعة المستندات والتصاميم؛ لمنع الأخطاء (Bug Prevention) قبل كتابة الكود، مما يوفر الوقت والتكلفة.
+</li>
+            </ul>
+        </div>
+    </div>
+
+    <button class="accordion">3. جدول حالات الاختبار الشامل (Test Case Mastery) <span>▼</span></button>
+    <div class="panel">
+        <p style="background: #e1f5fe; padding: 10px; border-radius: 5px;">
+    💡 <b>تطبيق عملي:</b> يمكنك فتح موقع 
+    <a href="https://www.demoblaze.com/" target="_blank" style="color: #0288d1; font-weight: bold;">DemoBlaze</a> 
+    وتجربة كتابة حالات اختبار مشابهة للجدول بالأسفل.
+</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th> <th>Title</th> <th>Precondition</th> <th>Test Data</th> <th>Steps</th> <th>Expected</th> <th>Actual</th> <th>Status</th> <th>Obsolete</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>TC_01</td>
+                    <td>Valid Login</td>
+                    <td>Site is open</td>
+                    <td>m_tarek / 123</td>
+                    <td>1. Enter User <br> 2. Enter Pass <br> 3. Click Login</td>
+                    <td>Dashboard Opens</td>
+                    <td>Dashboard Opens</td>
+                    <td><span class="status pass">PASS</span></td>
+                    <td>No</td>
+                </tr>
+                <tr>
+                    <td>TC_02</td>
+                    <td>Empty Login</td>
+                    <td>Login popup open</td>
+                    <td>Empty fields</td>
+                    <td>1. Leave fields empty <br> 2. Click Login</td>
+                    <td>Alert: Fill fields</td>
+                    <td>No alert shown</td>
+                    <td><span class="status fail">FAIL</span></td>
+                    <td>No</td>
+                </tr>
+                <tr>
+                    <td>TC_03</td>
+                    <td>Expired Offer</td>
+                    <td>Cart has items</td>
+                    <td>Code: SAVE50</td>
+                    <td>1. Apply Expired Code</td>
+                    <td>Error: Code Expired</td>
+                    <td>-</td>
+                    <td><span class="status blocked">BLOCKED</span></td>
+                    <td>Yes</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <button class="accordion">4. تقرير العيوب الاحترافي (Bug Report Details) <span>▼</span></button>
+    <div class="panel">
+        <table>
+            <tr> <th>Field</th> <th>Your Data / Details</th> </tr>
+            <tr> <td><b>Title</b></td> <td>[Module Name] - Clear & Concise description of the bug</td> </tr>
+            <tr> <td><b>Environment</b></td> <td>OS, Browser version, Device type</td> </tr>
+            <tr> <td><b>Precondition</b></td> <td>What needs to be ready before reproducing the bug</td> </tr>
+            <tr> <td><b>Steps to Reproduce</b></td> <td>1. Step one <br> 2. Step two <br> 3. Step three</td> </tr>
+            <tr> <td><b>Expected Result</b></td> <td>What should have happened according to requirements</td> </tr>
+            <tr> <td><b>Actual Result</b></td> <td>What actually happened (The Bug)</td> </tr>
+            <tr> <td><b>Attachments</b></td> <td>Screenshots, Videos, Log files</td> </tr>
+            <tr> <td><b>Priority</b></td> <td>Low, Medium, High, Urgent (Business Impact)</td> </tr>
+            <tr> <td><b>Severity</b></td> <td>Minor, Major, Critical, Blocker (Technical Impact)</td> </tr>
+            <tr> <td><b>Assign To</b></td> <td>Name of Developer or Team Lead</td> </tr>
+        </table>
+        <h4 style="margin-top:20px; color:var(--primary);">أمثلة لتحديد الأولويات (Severity vs Priority Matrix):</h4>
+<table style="min-width: 100%; font-size: 12px;">
+    <tr style="background:#f1f1f1;">
+        <th>Scenario</th>
+        <th>Severity</th>
+        <th>Priority</th>
+        <th>السبب</th>
+    </tr>
+    <tr>
+        <td>الموقع بيعمل Crash في صفحة الدفع</td>
+        <td><span style="color:red; font-weight:bold;">Critical</span></td>
+        <td><span style="color:red; font-weight:bold;">High</span></td>
+        <td>وظيفة حيوية معطلة تماماً وتأثير مالي مباشر.</td>
+    </tr>
+    <tr>
+        <td>لوجو الشركة ممسوح من الصفحة الرئيسية</td>
+        <td><span>Low</span></td>
+        <td><span style="color:red; font-weight:bold;">High</span></td>
+        <td>تأثير تقني ضعيف لكن تأثير سيء جداً على سمعة الشركة.</td>
+    </tr>
+    <tr>
+        <td>السيستم بيقع عند رفع ملف حجمه 100 جيجا</td>
+        <td><span style="color:red; font-weight:bold;">Critical</span></td>
+        <td><span>Low</span></td>
+        <td>مشكلة تقنية كبيرة لكن احتمال حدوثها من المستخدم ضئيل جداً.</td>
+    </tr>
+    <tr>
+        <td>خطأ إملائي في صفحة "اتصل بنا" بالأسفل</td>
+        <td><span>Low</span></td>
+        <td><span>Low</span></td>
+        <td>خطأ بسيط لا يعيق الاستخدام ولا يلاحظه الكثيرون.</td>
+    </tr>
+</table>
+        
+    </div>
+   <button class="accordion" style="border-right: 6px solid var(--secondary);">5. بيئة العمل: منهجية Agile وأداة Jira <span>▼</span></button>
+    <div class="panel">
+        <div class="thinking-box" style="background-color: #e3f2fd; border-right-color: var(--secondary);">
+            <h3>1. يعني إيه Agile؟</h3>
+            <p>بدل ما بنسلم المشروع كله مرة واحدة بعد شهور (Waterfall)، بنقسم الشغل لفترات قصيرة اسمها <b>Sprints</b> (مدتها من أسبوع لأسبوعين). في نهاية كل Sprint بنسلم "جزء" شغال من البرنامج.</p>
+            
+            <ul>
+                <li><b>User Story:</b> هي المتطلب بس من وجهة نظر المستخدم (مثلاً: "كصاحب حساب، أريد تغيير كلمة المرور لأحمي بياناتي").</li>
+                <li><b>Daily Stand-up:</b> اجتماع يومي سريع (15 دقيقة) بنقول فيه: عملنا إيه؟ هنعمل إيه؟ وإيه المشاكل اللي واجهتنا؟</li>
+            </ul>
+
+            <h3>2. أداة Jira (المنظم الذكي):</h3>
+            <p>هي أهم أداة لإدارة المشاريع. بنستخدمها في:</p>
+            <ul>
+                <li><b>Backlog:</b> المخزن اللي فيه كل الـ User Stories اللي المفروض تتعمل.</li>
+                <li><b>Board:</b> لوحة بنشوف فيها حالة المهام (To Do -> In Progress -> In Testing -> Done).</li>
+                <li><b>Bug Tracking:</b> لما بنلاقي Bug بنفتحه على Jira وبنعمله Assign للمبرمج ونتابع حالته من هناك.</li>
+            </ul>
+        </div>
+    </div>
+    <button class="accordion">6. المصادر والشهادات (ISTQB & Academy) <span>▼</span></button>
+    <div class="panel">
+        <p>لمتابعة المحتوى التعليمي والدروس المسجلة، يمكنك زيارة أكاديمية منونة:</p>
+        <a href="https://sites.google.com/view/manoona-qa-academy?usp=sharing" target="_blank" class="nav-card" style="width: auto; display: inline-block; padding: 10px 20px;">
+            زيارة Manoona QA Academy 🔗
+        </a>
+        <br><br>
+        <p>المحتوى الأكاديمي الرسمي: <a href="https://www.istqb.org/" target="_blank">ISTQB Official Site</a></p>
+    </div>
+
+    <button class="accordion">7. التحضير للمقابلة الشخصية (Interview Q&A) <span>▼</span></button>
+    <div class="panel">
+        <div class="thinking-box" style="background-color: #f0f4f8; border-right-color: #3498db;">
+            <h3 style="color: #2c3e50;">أهم الأسئلة التقنية والشخصية (Technical & Behavioral):</h3>
+            
+            <div style="margin-bottom: 20px;">
+                <b>1. إيه الفرق بين الـ Severity والـ Priority؟</b><br>
+                <p>• <b>Severity:</b> هي مدى تأثير الـ Bug على السيستم تقنياً (زي زرار الدفع مش شغال - Critical).<br>
+                • <b>Priority:</b> هي أهمية تصليح الـ Bug بالنسبة للبزنس والوقت (زي لوجو الشركة غلط في الصفحة الرئيسية - High Priority رغم إنه مش موقف السيستم).</p>
+            </div>
+
+            <hr>
+
+            <div style="margin-bottom: 20px;">
+                <b>2. إيه الفرق بين الـ Regression والـ Retesting؟</b><br>
+                <p>• <b>Retesting:</b> بختبر الـ Bug اللي كان موجود عشان أتأكد إنه اتصلح.<br>
+                • <b>Regression:</b> بختبر الأجزاء القديمة اللي كانت شغالة عشان أتأكد إن التصليح الجديد مأثرش عليها.</p>
+            </div>
+
+            <hr>
+
+            <div style="margin-bottom: 20px;">
+                <b>3. المبرمج بيقول "It's not a bug" أو "مش عارف أطلعها عندي".. هتعمل إيه؟</b><br>
+                <p>• أولاً: أتأكد من الـ Steps والـ Environment كويس.<br>
+                • ثانياً: أرفق فيديو أو Screenshot واضح جداً.<br>
+                • ثالثاً: لو لسه فيه خلاف، بنرجع للـ Requirements أو الـ Team Lead للفصل في الموضوع بهدوء.</p>
+            </div>
+
+            <hr>
+
+            <div style="margin-bottom: 20px;">
+                <b>4. يعني إيه Exploratory Testing؟</b><br>
+                <p>هو نوع من الاختبار "الاستكشافي" بنعمله من غير Test Cases مكتوبة، بنعتمد فيه على خبرة الـ Tester وفهمه للسيستم عشان يطلع Bugs غير متوقعة.</p>
+            </div>
+        </div>
+    </div>
+    <button class="accordion" style="border-right: 6px solid var(--accent);">8. أسرار المحترفين (Senior QA Secrets) <span>▼</span></button>
+    <div class="panel">
+        <div class="thinking-box" style="background-color: #fff3e0; border-right-color: var(--accent);">
+            
+            <div style="margin-bottom: 20px;">
+                <b style="color: #d35400;">1. الاختبار الساكن (Static Testing / Reviews):</b><br>
+                <p>مش لازم استنى الكود يخلص عشان أبدأ! الـ Senior QA بيختبر "الورق" (Requirements & Design). لو لقيت غلطة في المتطلبات وصلحتها، إنت كدة وفرت على الشركة مبالغ ضخمة كانت هتتصرف في كود غلط.</p>
+            </div>
+
+            <hr>
+
+            <div style="margin-bottom: 20px;">
+                <b style="color: #d35400;">2. مهارة توقع الخطأ (Error Guessing):</b><br>
+                <p>دي مهارة بتيجي بالخبرة. الـ QA الشاطر بيتوقع الـ Bug قبل ما يدور عليه. 
+                <br><b>أمثلة:</b> حقول التواريخ (Date pickers)، رفع الملفات الكبيرة (File Upload)، أو كتابة رموز غريبة في خانة الاسم.</p>
+            </div>
+
+            <hr>
+
+            <div style="margin-bottom: 20px;">
+                <b style="color: #d35400;">3. معايير الخروج (Exit Criteria):</b><br>
+                <p>إمتى بنقول "خلاص كفاية تست"؟ الاختبار ملوش نهاية، بس بنوقف لما:
+                <br>• نخلص كل الـ Test Cases المخطط لها.
+                <br>• الـ Deadlines (الوقت المحدد) يخلص.
+                <br>• نغطي كل الـ Risks العالية والـ Critical Bugs تتصلح.</p>
+            </div>
+
+            <hr>
+
+            <div style="margin-bottom: 20px;">
+                <b style="color: #d35400;">4. الـ Regression vs Retesting (الفرق الجوهري):</b><br>
+                <p>الـ <b>Retesting</b> هو "هل الـ Bug ده اتصلح؟" (علاقة مباشرة بالـ Bug).
+                <br>الـ <b>Regression</b> هو "هل التصليح ده بوظ حاجة تانية بعيدة عنه؟" (علاقة باستقرار السيستم ككل).</p>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!--//**************************************************************************************************//-->
+<div class="container" id="automation-section" style="margin-top: 50px; border-top: 5px solid var(--success);">
+    <h2 style="text-align: center; color: var(--primary);">الموسوعة الشاملة للأتمتة (Selenium & Java) ⚙️</h2>
+
+    <button class="accordion">1. متى نبدأ الأتمتة؟ (The Strategic Start) <span>▼</span></button>
+    <div class="panel">
+        <div class="thinking-box" style="background-color: #f1f8e9;">
+            <p>قبل كتابة كود واحد، اسأل نفسك:</p>
+            <ul>
+                <li><b>ROI:</b> هل تكلفة كتابة السكريبت أقل من تكرار الاختبار يدوياً؟</li>
+                <li><b>هل التست متكرر (Regression)؟</b> لو آه، يبقى أوتوميشن فوراً.</li>
+                <li><b>هل الموقع مستقر (Stable)؟</b> لو بيتغير كل يوم، استنى المانيوال يخلص الأول.</li>
+                <li><b>موقع التطبيق العملي:</b> جرب كل اللي هتتعلمه هنا على موقع <a href="https://www.saucedemo.com/" target="_blank" style="color:var(--accent); font-weight:bold;">Saucedemo 🌐</a></li>
+            </ul>
+        </div>
+    </div>
+
+
+    <button class="accordion">2. تجهيز معمل الاختبار (Environment Setup) <span>▼</span></button>
+    <div class="panel">
+        <p>الأدوات الأساسية التي نستخدمها:</p>
+        <ul>
+            <li><b>Java JDK:</b> لغة البرمجة الأساسية.</li>
+            <li><b>IntelliJ / Eclipse:</b> بيئة التطوير.</li>
+            <li><b>Maven:</b> لإدارة الـ Dependencies.</li>
+        </ul>
+        <code style="display:block; background:#333; color:#fff; padding:15px; border-radius:5px; direction:ltr; text-align:left;">
+            &lt;!-- Selenium Dependency --&gt;<br>
+            &lt;dependency&gt;<br>
+            &nbsp;&nbsp;&lt;groupId&gt;org.seleniumhq.selenium&lt;/groupId&gt;<br>
+            &nbsp;&nbsp;&lt;artifactId&gt;selenium-java&lt;/artifactId&gt;<br>
+            &nbsp;&nbsp;&lt;version&gt;4.x.x&lt;/version&gt;<br>
+            &lt;/dependency&gt;
+        </code>
+    </div>
+    <button class="accordion">3. فن الوصول للعناصر (Locators Deep Dive) <span>▼</span></button>
+    <div class="panel">
+        <p>الوصول للعنصر هو 50% من نجاح السكريبت. إليك المرجع الشامل:</p>
+        <div class="info-box" style="background: #e3f2fd; padding: 10px; border-radius: 5px; margin-bottom: 10px;">
+            🔗 <b>مرجع منونة الخاص للـ Locators:</b> 
+            <a href="https://drive.google.com/file/d/1QpltFM0aiuM2tXZpaQGqU06eDWF1D574/view?usp=drivesdk" target="_blank">اضغط هنا لتحميل ملف الشرح المفصل</a>
+        </div>
+        <table>
+            <tr><th>الطريقة</th><th>Syntax (Xpath)</th><th>متى نستخدمها؟</th></tr>
+            <tr><td>Basic Xpath</td><td><code>//tag[@attr='value']</code></td><td>لما يكون فيه attribute ثابت</td></tr>
+            <tr><td>Contains</td><td><code>//*[contains(@id,'user')]</code></td><td>لما يكون الـ ID بيتغير (Dynamic)</td></tr>
+            <tr><td>Text Search</td><td><code>//button[text()='Login']</code></td><td>للوصول للزرار عن طريق اسمه</td></tr>
+            <tr><td>Axes (الأقارب)</td><td><code>//input/parent::div</code></td><td>للوصول للعنصر الأب أو الأخ</td></tr>
+        </table>
+        
+    </div>
+
+    <button class="accordion">4. التفاعل مع الصفحة (Interactions & JavaScript) <span>▼</span></button>
+    <div class="panel">
+        <p><b>الأوامر الأساسية:</b></p>
+        <code style="display:block; background:#f4f4f4; padding:15px; direction:ltr; text-align:left; border-radius:5px;">
+            driver.get("url"); // فتح الموقع <br>
+            element.click(); // ضغطة <br>
+            element.sendKeys("Standard_user"); // كتابة <br>
+            element.isDisplayed(); // هل العنصر ظاهر؟
+        </code>
+        <p><b>التحكم المتقدم (Actions Class & Scroll):</b></p>
+        <code style="display:block; background:#333; color:#fff; padding:15px; direction:ltr; text-align:left; border-radius:5px;">
+            // الـ Scroll لأسفل الصفحة <br>
+            JavascriptExecutor js = (JavascriptExecutor) driver; <br>
+            js.executeScript("window.scrollTo(0, document.body.scrollHeight)"); <br><br>
+            // الـ Hover (الوقوف على القائمة) <br>
+            Actions actions = new Actions(driver); <br>
+            actions.moveToElement(element).perform();
+        </code>
+    </div>
+
+    <button class="accordion">5. حل مشكلة السرعة (Wait Strategies) <span>▼</span></button>
+    <div class="panel">
+        <div class="interview-q">
+            <b>لماذا نستخدم WebDriverWait؟</b> لأن المتصفح أسرع من تحميل الموقع، فبنقول للسيلينيوم "استنى لحد ما الزرار يبقى Clickable".
+        </div>
+        <code style="display:block; background:#fffbe6; padding:15px; direction:ltr; text-align:left; border-radius:5px; border:1px solid #ffe58f;">
+            WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10)); <br>
+            wait.until(ExpectedConditions.elementToBeClickable(By.id("login-button")));
+        </code>
+    </div>
+
+    <button class="accordion">6. الحالات المعقدة (Frames, Alerts & Windows) <span>▼</span></button>
+    <div class="panel">
+        <p>أحياناً الزرار يكون جوه Frame أو تطلع رسالة Alert، السيلينيوم مش هيشوفهم غير لما "ننقل" التركيز ليهم:</p>
+        <h4>كيفية التعامل مع الـ JavaScript Alerts:</h4>
+            <p>لما بيظهر Alert، المتصفح بيبقى "مقفول" لحد ما تاخدي قرار. بنستخدم أمر <code>switchTo().alert()</code> للتحكم فيه:</p>
+            <ul style="direction: ltr; text-align: left; list-style: none;">
+                <li>✅ <b>driver.switchTo().alert().accept();</b> <br> <small style="direction: rtl; display: block;">// للضغط على "OK" أو "موافق"</small></li>
+                <br>
+                <li>❌ <b>driver.switchTo().alert().dismiss();</b> <br> <small style="direction: rtl; display: block;">// للضغط على "Cancel" أو "إلغاء"</small></li>
+                <br>
+                <li>📝 <b>driver.switchTo().alert().sendKeys("Text");</b> <br> <small style="direction: rtl; display: block;">// لو الـ Alert فيه مكان للكتابة (Prompt)</small></li>
+                <br>
+                <li>📖 <b>driver.switchTo().alert().getText();</b> <br> <small style="direction: rtl; display: block;">// عشان تقرأ الرسالة اللي مكتوبة جوه الـ Alert وتتأكد منها</small></li>
+            </ul>
+        <ul>
+            <li><b>Alerts:</b> <code>driver.switchTo().alert().accept();</code></li>
+            <li><b>Frames:</b> <code>driver.switchTo().frame("frameName");</code></li>
+            <li><b>Windows:</b> <code>driver.switchTo().window(windowHandle);</code></li>
+        </ul>
+    </div>
+
+    <button class="accordion">7. إطار العمل والتحقق (TestNG: The Engine) <span>▼</span></button>
+    <div class="panel">
+        <div class="thinking-box" style="background-color: #fff3e0; border-right-color: #e67e22;">
+            <h3>ما هو TestNG ولماذا نستخدمه؟</h3>
+            <p>هو Testing Framework مستوحى من JUnit ولكنه أقوى بكتير. حرف الـ <b>NG</b> يعني <b>Next Generation</b>. بنستخدمه للأسباب دي:</p>
+            <ul>
+                <li><b>التنظيم (Annotations):</b> بيسمح لنا نحدد إيه يتنفذ قبل التست وإيه بعده بسهولة.</li>
+                <li><b>التقارير (Reporting):</b> بيطلع تقرير تلقائي يقولنا كم تست نجح وكم فشل.</li>
+                <li><b>الترتيب (Priority):</b> بنقدر نحدد ترتيب تنفيذ الاختبارات (مين يشتغل الأول).</li>
+                <li><b>البيانات (Data Driven):</b> بيخلينا نجرب نفس التست ببيانات كتير (زي 10 مستخدمين مختلفين) بضغطة واحدة.</li>
+                <li><b>المجموعات (Groups):</b> نقدر نجمع اختبارات "الـ Smoke" لوحدها و"الـ Regression" لوحدها.</li>
+            </ul>
+        </div>
+
+        <h4>أهم الـ Annotations (الترتيب السحري):</h4>
+        <div style="direction: ltr; text-align: left; background: #f9f9f9; padding: 15px; border-radius: 8px; border: 1px solid #ddd;">
+            <b style="color: #2c3e50;">@BeforeClass:</b> <span style="color: #7f8c8d;">// Setup (فتح المتصفح مرة واحدة للكل)</span><br><br>
+            <b style="color: #2c3e50;">@BeforeMethod:</b> <span style="color: #7f8c8d;">// تنفيذ كود قبل كل @Test (زي مسح الـ Cookies)</span><br><br>
+            <b style="color: #e67e22;">@Test(priority = 1):</b> <span style="color: #d35400;">// الاختبار الفعلي الأول</span><br><br>
+            <b style="color: #2c3e50;">@AfterMethod:</b> <span style="color: #7f8c8d;">// تنفيذ كود بعد كل @Test (زي تصوير الشاشة لو فشل)</span><br><br>
+            <b style="color: #2c3e50;">@AfterClass:</b> <span style="color: #7f8c8d;">// Cleanup (قفل المتصفح نهائياً)</span>
+        </div>
+
+        <h4>التحقق من النجاح (Soft vs Hard Assertions):</h4>
+        <p>التست ملوش قيمة لو مفيش حاجة تأكد النتيجة. بنستخدم الـ <b>Assertions</b>:</p>
+        <ul>
+            <li><b>Hard Assert:</b> لو فشل، التست بيقف فوراً ومبيكملش اللي بعده.</li>
+            <li><b>Soft Assert:</b> لو فشل، بيكمل التست للآخر وبعدين يقولك "خد بالك كان فيه غلطة فوق".</li>
+        </ul>
+        <code style="display:block; background:#e8f5e9; padding:15px; direction:ltr; text-align:left; border-radius:5px;">
+            Assert.assertTrue(element.isDisplayed(), "Element should be visible!");
+        </code>
+        <div style="margin-top: 20px; border: 1px dashed var(--success); padding: 15px; border-radius: 8px;">
+    <h4 style="color: var(--success);">📸 تريكة تصوير الشاشة (Taking Screenshots):</h4>
+    <p>أهم حاجة لما التست يفشل هي الصورة! بنستخدم الـ <b>TakesScreenshot</b> Interface عشان نصور الشاشة ونحفظها كملف:</p>
+    <code style="display:block; background:#f4f4f4; padding:15px; direction:ltr; text-align:left; border-radius:5px;">
+        File srcFile = ((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE); <br>
+        FileUtils.copyFile(srcFile, new File("./screenshots/failure.png"));
+    </code>
+    <p><small>💡 <b>نصيحة محترفين:</b> بنحط الكود ده جوه الـ <code>@AfterMethod</code> في TestNG وبنقوله: "لو التست فشل بس، صور الشاشة".</small></p>
+</div>
+    </div>
+
+    <button class="accordion" style="border-right: 6px solid #9b59b6;">8. مثال عملي متكامل (Full Script: Saucedemo) <span>▼</span></button>
+    <div class="panel">
+        <p>ده كود حقيقي بيجمع كل اللي اتعلمناه (Locators, Actions, Assertions, TestNG):</p>
+        <code style="display:block; background:#2d3436; color:#dfe6e9; padding:20px; border-radius:10px; direction:ltr; text-align:left; font-size:12px;">
+            @Test<br>
+            public void loginTest() {<br>
+            &nbsp;&nbsp; // 1. Open Site<br>
+            &nbsp;&nbsp; driver.get("https://www.saucedemo.com/");<br><br>
+            &nbsp;&nbsp; // 2. Interact with Elements<br>
+            &nbsp;&nbsp; driver.findElement(By.id("user-name")).sendKeys("standard_user");<br>
+            &nbsp;&nbsp; driver.findElement(By.id("password")).sendKeys("secret_sauce");<br>
+            &nbsp;&nbsp; driver.findElement(By.id("login-button")).click();<br><br>
+            &nbsp;&nbsp; // 3. Assert Success<br>
+            &nbsp;&nbsp; boolean isInventoryVisible = driver.findElement(By.className("inventory_list")).isDisplayed();<br>
+            &nbsp;&nbsp; Assert.assertTrue(isInventoryVisible, "Login Failed!");<br>
+            }
+        </code>
+    </div>
+
+    <button class="accordion" style="border-right: 6px solid #e74c3c;">9. تنظيم الكود الاحترافي (What is POM?) <span>▼</span></button>
+    <div class="panel">
+        <div class="thinking-box" style="background-color: #fdeaea; border-right-color: #e74c3c;">
+            <h3>الـ POM (Page Object Model)</h3>
+            <p>هو **Design Pattern في الأوتوميشن** وظيفته فصل "أماكن العناصر" عن "خطوات التست".</p>
+            <ul>
+                <li><b>Page Class:</b> بنحط فيه الـ Locators والـ Actions (زي زرار الـ Login والـ Click عليه).</li>
+                <li><b>Test Class:</b> بنحط فيه الـ Test Logic والـ Assertions بس.</li>
+            </ul>
+            <b>الفائدة:</b> لو الموقع اتغير، بتعدل في مكان واحد بس. 
+        </div>
+    </div>
+
+    <button class="accordion" style="border-right: 6px solid #2ecc71;">10. أسئلة الإنترفيو في الأتمتة (Automation Interview Q&A) <span>▼</span></button>
+    <div class="panel">
+        <div class="thinking-box" style="background-color: #e8f5e9; border-right-color: #2ecc71;">
+            <div style="margin-bottom: 15px;">
+                <b>س1: إيه الفرق بين driver.close() و driver.quit()؟</b><br>
+                ج: <b>close()</b> بتقفل الـ Window الحالية بس. أما <b>quit()</b> بتقفل كل الـ Windows وبتقفل الـ Driver خالص (ده الأفضل في الـ AfterClass).
+            </div>
+            <hr>
+            <div style="margin-bottom: 15px;">
+                <b>س2: إزاي بتتعامل مع الـ Dynamic Web Elements؟</b><br>
+                ج: بستخدم الـ <b>Contains</b> أو الـ <b>Starts-with</b> في الـ Xpath، أو بدور على عنصر ثابت "أب" وأوصل للعنصر بتاعي منه.
+            </div>
+            <hr>
+            <div style="margin-bottom: 15px;">
+                <b>س3: إيه هو الـ Data Driven Testing؟</b><br>
+                ج: هو إني أجرب السكريبت ببيانات كتير من مصدر خارجي (زي Excel أو DataProvider في TestNG) بدل ما أكتب البيانات جوه الكود.
+            </div>
+        </div>
+    </div>
+
+    <button class="accordion" style="border-right: 6px solid #1abc9c;">11. تسليم المشروع وتشغيله (Reporting & CI/CD) <span>▼</span></button>
+    <div class="panel">
+        
+        <div class="thinking-box" style="background-color: #e0f2f1; border-right-color: #1abc9c;">
+            <h4 style="color: #00796b; margin-top: 0;">📊 أولاً: التقارير الاحترافية (Extent Reports)</h4>
+            <p>في الشركات، المدير مش بيفتح الـ Console؛ هو محتاج تقرير تفاعلي (Dashboard) يوضح حالة المشروع.</p>
+            <p><b>الفائدة:</b> استخدام مكتبة <b>Extent Reports</b> لإخراج تقارير تفاعلية توضح نسبة النجاح والفشل بالرسوم البيانية (Pie Charts) مع إرفاق صور الـ Bugs أوتوماتيكياً.</p>
+            <code style="display:block; background:#f4f4f4; padding:10px; direction:ltr; text-align:left; border-radius:5px; font-size: 13px;">
+                ExtentSparkReporter htmlReporter = new ExtentSparkReporter("Report.html");<br>
+                ExtentReports extent = new ExtentReports();
+            </code>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
+
+        <div class="thinking-box" style="background-color: #f3e5f5; border-right-color: #8e24aa;">
+            <h4 style="color: #6a1b9a; margin-top: 0;">🚀 ثانياً: التشغيل الأوتوماتيكي (CI/CD - Jenkins)</h4>
+            <p><b>سؤال إنترفيو مهم:</b> إزاي بنشغل السكريبتات دي أوتوماتيك كل يوم من غير ما نفتح الـ Laptop؟</p>
+            <p><b>الإجابة:</b> عن طريق ربط الكود بأدوات الـ <b>CI/CD</b> زي <b>Jenkins</b> أو <b>GitHub Actions</b>. بنعمل "Pipeline" يشغل التستات لوحده أول ما المبرمج يرفع كود جديد، أو في وقت محدد (Scheduled Run).</p>
+            <p>• <b>الهدف:</b> التأكد إن الكود الجديد مبوظش القديم فوراً (Continuous Testing).</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!--***************************************************************************************************************************-->
+<div class="container" id="api-section" style="margin-top: 50px; border-top: 5px solid #ff6c37;">
+    <h2 style="text-align: center; color: #ff6c37;">موسوعة اختبار الواجهات البرمجية (API Testing - Postman) 🚀</h2>
+
+    <button class="accordion">1. ما هو الـ API ولماذا نختبره؟ <span>▼</span></button>
+    <div class="panel">
+        <div class="thinking-box" style="background-color: #fff3e0; border-right-color: #ff6c37;">
+            <p>الـ <b>API (Application Programming Interface)</b> هو الوسيط اللي بيخلي الـ Frontend يكلم الـ Backend. إحنا بنعمله تست عشان نتأكد إن البيانات بتتبعت وبتيجي صح قبل ما تظهر للمستخدم.</p>
+            <ul>
+                <li><b>التست بيوفر وقت:</b> لو اكتشفنا غلطة في الـ API، بنصلحها أسهل بكتير من لما نكتشفها في الـ UI.</li>
+                <li><b>الأمان:</b> التأكد إن مش أي حد يقدر يوصل لبيانات مش بتاعته (Authentication).</li>
+            </ul>
+        </div>
+    </div>
+
+    <button class="accordion">2. أفعال الـ API الأساسية (HTTP Methods) <span>▼</span></button>
+    <div class="panel">
+        <p>كل طلب بتبعته للسيرفر لازم يكون ليه "فعل" محدد:</p>
+        <table style="width:100%; border-collapse: collapse; text-align: center;">
+            <tr style="background:#ff6c37; color:white;"><th>Method</th><th>الوظيفة (Action)</th></tr>
+            <tr><td><b style="color:green;">GET</b></td><td>قراءة بيانات (زي جلب بيانات مستخدم)</td></tr>
+            <tr><td><b style="color:blue;">POST</b></td><td>إنشاء بيانات جديدة (زي عمل حساب جديد)</td></tr>
+            <tr><td><b style="color:orange;">PUT</b></td><td>تحديث كامل للبيانات (تعديل البروفايل بالكامل)</td></tr>
+            <tr><td><b style="color:#d35400;">PATCH</b></td><td>تحديث جزئي (تغيير كلمة السر فقط)</td></tr>
+            <tr><td><b style="color:red;">DELETE</b></td><td>حذف بيانات (مسح بوست أو حساب)</td></tr>
+        </table>
+    </div>
+
+    <button class="accordion">3. أكواد الاستجابة (HTTP Status Codes) - تريكات الإنترفيو <span>▼</span></button>
+    <div class="panel">
+        <p>السيرفر بيرد برقم بيعرفنا الحالة، والتقسيمة دي لازم تكون في بالك دايماً:</p>
+        <ul style="list-style: none;">
+            <li>✅ <b>2xx (Success):</b> زي <b>200 OK</b> (تمام) أو <b>201 Created</b> (تم الإنشاء).</li>
+            <li>🔄 <b>3xx (Redirection):</b> الصفحة اتنقلت لمكان تاني.</li>
+            <li>❌ <b>4xx (Client Error):</b> غلطة منك، زي <b>404 Not Found</b> أو <b>401 Unauthorized</b> (مش مسموح لك).</li>
+            <li>🔥 <b>5xx (Server Error):</b> غلطة من السيرفر، زي <b>500 Internal Server Error</b>.</li>
+        </ul>
+    </div>
+
+    <button class="accordion">4. الاحتراف في أداة Postman <span>▼</span></button>
+    <div class="panel">
+        <p>الـ Postman مش بس بيبعت طلبات، ده بيخليك تنظم شغلك:</p>
+        <ul>
+            <li><b>Collections:</b> فولدر بنجمع فيه كل الـ Requests الخاصة بمشروع واحد.</li>
+            <li><b>Environments:</b> متغيرات (Variables) عشان تغير الـ URL بسهولة من Test لـ Production.</li>
+            <li><b>Parameters:</b> الـ <b>Query Params</b> (بتظهر في الـ URL) والـ <b>Path Params</b>.</li>
+            <li><b>Headers:</b> معلومات إضافية زي الـ <code>Content-Type: application/json</code>.</li>
+        </ul>
+    </div>
+
+    <button class="accordion">5. كتابة الاختبارات التلقائية (API Automation) <span>▼</span></button>
+    <div class="panel">
+        <p>جوه تاب <b>Tests</b>، بنكتب كود JavaScript عشان يتأكد من النتيجة أوتوماتيك:</p>
+        <code style="display:block; background:#2d3436; color:#00ff00; padding:15px; direction:ltr; text-align:left; border-radius:10px;">
+            // التأكد إن الحالة 200 <br>
+            pm.test("Status code is 200", function () { <br>
+            &nbsp;&nbsp;pm.response.to.have.status(200); <br>
+            }); <br><br>
+            // التأكد إن الاسم في الرد هو 'Manoona' <br>
+            pm.test("Check Name", function () { <br>
+            &nbsp;&nbsp;var jsonData = pm.response.json(); <br>
+            &nbsp;&nbsp;pm.expect(jsonData.name).to.eql("Manoona"); <br>
+            });
+        </code>
+    </div>
+
+    <button class="accordion">6. أسئلة إنترفيو الـ API (The Golden Questions) <span>▼</span></button>
+    <div class="panel">
+        <div class="interview-q">
+            <b>س: إيه الفرق بين الـ Params والـ Body؟</b><br>
+            ج: الـ **Params** بتتبعت في الـ URL (غالباً مع الـ GET)، أما الـ **Body** بتبعت فيه بيانات تقيلة أو حساسة (مع الـ POST/PUT) وبيكون غالباً بصيغة JSON.
+        </div>
+        <hr>
+        <div class="interview-q" >
+            <b>س: يعني إيه API Documentation؟</b><br>
+            ج: هو الكتالوج اللي المبرمج بيديه للـ Tester (زي **Swagger**) عشان يعرف الـ Endpoints والبيانات المطلوبة لكل طلب.
+        </div>
+    </div>
+
+    <button class="accordion">7. المصطلحات المتقدمة (Payload & Auth) <span>▼</span></button>
+    <div class="panel">
+        <div class="thinking-box" style="background-color: #fce4ec; border-right-color: #d81b60;">
+            <p>فيه حاجتين دايماً بيسألوا عنهم في شغل الـ APIs الحقيقي:</p>
+            <ul>
+                <li><b>JSON Payload:</b> ده شكل البيانات اللي بتبعتها في الـ Body (زي ملف البطاقة بتاعك بس بلغة الكمبيوتر).</li>
+                <li><b>Authentication (Bearer Token):</b> ده "مفتاح" الدخول؛ السيرفر مش هيفتح لك البيانات غير لما تبعت الـ Token ده في الـ Header عشان يتأكد إنك شخص مسموح له.</li>
+            </ul>
+        </div>
+    </div>
+
+    <button class="accordion">8. كيفية استخراج الـ API من أي موقع (Network Tab) <span>▼</span></button>
+    <div class="panel">
+        <div class="thinking-box" style="background-color: #fff3e0; border-right-color: #ff6c37;">
+            <p>ممكن تطلعي الـ API لأي موقع بنفسك بدون Swagger:</p>
+            <ol>
+                <li>افتح الموقع واضغط <b>F12</b> ثم اختر تاب <b>Network</b>.</li>
+                <li>اختر فئة <b>Fetch/XHR</b>.</li>
+                <li>قم بعمل أي إجراء في الموقع (مثل تسجيل الدخول)؛ سيظهر الـ Request أمامك.</li>
+                <li>كليك يمين واختاري <b>Copy as cURL</b> واعملي له <b>Import</b> في Postman.</li>
+            </ol>
+        </div>
+    </div>
+
+    <button class="accordion">9.تطبيق عملي (Fake Platzi API Store) 🛍️ <span>▼</span></button>
+    <div class="panel">
+        <div class="info-box" style="background: #e3f2fd; padding: 10px; border-radius: 5px;">
+            🔗 <b>رابط التدريب:</b> <a href="https://fakeapi.platzi.com/" target="_blank">Platzi Fake Store API</a>
+        </div>
+        <p><b>أمثلة للـ Endpoints (للتجربة):</b></p>
+        <code style="display:block; background:#2d3436; color:#00ff00; padding:10px; direction:ltr; text-align:left; border-radius:5px; font-size:12px;">
+            GET: https://api.escuelajs.co/api/v1/products <br>
+            POST: https://api.escuelajs.co/api/v1/users/
+        </code>
+
+
+<div style="margin-top: 20px; overflow-x: auto;">
+    <h4 style="color: #ff6c37; border-bottom: 2px solid #ff6c37; padding-bottom: 5px;">📋 سجل اختبار الـ API الاحترافي (API Execution Log)</h4>
+    <table style="width: 100%; border-collapse: collapse; min-width: 900px; background-color: white; font-size: 14px;">
+        <thead>
+            <tr style="background-color: #ff6c37; color: white; text-align: center;">
+                <th style="padding: 10px; border: 1px solid #ddd;">ID</th>
+                <th style="padding: 10px; border: 1px solid #ddd;">Endpoint & Method</th>
+                <th style="padding: 10px; border: 1px solid #ddd;">Test Steps</th>
+                <th style="padding: 10px; border: 1px solid #ddd;">Expected Result</th>
+                <th style="padding: 10px; border: 1px solid #ddd;">Actual Result</th>
+                <th style="padding: 10px; border: 1px solid #ddd;">Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="padding: 10px; border: 1px solid #ddd; text-align: center; font-weight: bold;">TC-01</td>
+                <td style="padding: 10px; border: 1px solid #ddd; direction: ltr; text-align: left;">
+                    <b style="color: green;">GET</b> /v1/products
+                </td>
+                <td style="padding: 10px; border: 1px solid #ddd;">
+                    1. ضع الرابط في Postman<br>
+                    2. اضغط Send
+                </td>
+                <td style="padding: 10px; border: 1px solid #ddd;">Status: 200 OK<br>قائمة المنتجات كاملة</td>
+                <td style="padding: 10px; border: 1px solid #ddd;">Status: 200 OK<br>تم جلب 20 منتج</td>
+                <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><span style="color: white; background: green; padding: 2px 8px; border-radius: 4px;">Pass</span></td>
+            </tr>
+            <tr style="background-color: #f9f9f9;">
+                <td style="padding: 10px; border: 1px solid #ddd; text-align: center; font-weight: bold;">TC-02</td>
+                <td style="padding: 10px; border: 1px solid #ddd; direction: ltr; text-align: left;">
+                    <b style="color: blue;">POST</b> /v1/users
+                </td>
+                <td style="padding: 10px; border: 1px solid #ddd;">
+                    1. افتح الـ Body<br>
+                    2. أضف بيانات المستخدم (JSON)<br>
+                    3. اضغط Send
+                </td>
+                <td style="padding: 10px; border: 1px solid #ddd;">Status: 201 Created<br>ظهور بيانات المستخدم الجديد</td>
+                <td style="padding: 10px; border: 1px solid #ddd;">Status: 201 Created<br>تم إنشاء الحساب بـ ID: 55</td>
+                <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><span style="color: white; background: green; padding: 2px 8px; border-radius: 4px;">Pass</span></td>
+            </tr>
+            <tr>
+                <td style="padding: 10px; border: 1px solid #ddd; text-align: center; font-weight: bold;">TC-03</td>
+                <td style="padding: 10px; border: 1px solid #ddd; direction: ltr; text-align: left;">
+                    <b style="color: green;">GET</b> /v1/products/999
+                </td>
+                <td style="padding: 10px; border: 1px solid #ddd;">
+                    1. اطلب ID غير موجود بالسيرفر
+                </td>
+                <td style="padding: 10px; border: 1px solid #ddd;">Status: 404 Not Found<br>رسالة خطأ واضحة</td>
+                <td style="padding: 10px; border: 1px solid #ddd;">Status: 404 Not Found<br>Message: Entity not found</td>
+                <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><span style="color: white; background: green; padding: 2px 8px; border-radius: 4px;">Pass</span></td>
+            </tr>
+            <tr style="background-color: #f9f9f9;">
+                <td style="padding: 10px; border: 1px solid #ddd; text-align: center; font-weight: bold;">TC-04</td>
+                <td style="padding: 10px; border: 1px solid #ddd; direction: ltr; text-align: left;">
+                    <b style="color: red;">DELETE</b> /v1/products/1
+                </td>
+                <td style="padding: 10px; border: 1px solid #ddd;">
+                    1. أرسل طلب الحذف لمنتج متاح
+                </td>
+                <td style="padding: 10px; border: 1px solid #ddd;">Status: 200 OK<br>القيمة "true" للحذف</td>
+                <td style="padding: 10px; border: 1px solid #ddd;">Status: 200 OK<br>تم الحذف بنجاح</td>
+                <td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><span style="color: white; background: green; padding: 2px 8px; border-radius: 4px;">Pass</span></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+    </div>
+
+    <button class="accordion"> 10.استراتيجية كتابة الاختبار (Postman Test Logic) <span>▼</span></button>
+    <div class="panel">
+        <p>في تاب الـ <b>Tests</b>، بنكتب كود JavaScript يتأكد من 3 حاجات أساسية:</p>
+        <code style="display:block; background:#2d3436; color:#00ff00; padding:15px; direction:ltr; text-align:left; border-radius:10px;">
+            // 1. التأكد من الكود (Status Code) <br>
+            pm.test("Status is 200", function () { pm.response.to.have.status(200); }); <br><br>
+            // 2. التأكد من البيانات (Response Body) <br>
+            pm.test("Check Title", function () { <br>
+            &nbsp;&nbsp;var jsonData = pm.response.json(); <br>
+            &nbsp;&nbsp;pm.expect(jsonData.title).to.not.be.null; <br>
+            }); <br><br>
+            // 3. التأكد من السرعة (Response Time) <br>
+            pm.test("Fast Response", function () { pm.expect(pm.response.responseTime).to.be.below(500); });
+        </code>
+    </div>
+
+    <button class="accordion"> 11.تريكة الـ JSON Schema Validation 💎 <span>▼</span></button>
+    <div class="panel">
+        <p>دي مهارة متقدمة للتأكد إن "هيكل" البيانات ثابت (يعني الـ ID دايماً رقم والـ Name نص)، وده بيضمن إن السيستم مش هيقع لو الداتا رجعت بنوع غلط.</p>
+    </div>
+</div>
+
+<footer style="background-color: #333; color: white; padding: 40px 20px; text-align: center; margin-top: 50px; direction: rtl;">
+    <h3 style="color: #1abc9c;">هل لديك استفسار أو ترغب في التعاون؟ 🤝</h3>
+    <p>بصفتي مهندسة جودة (QA Engineer)، يسعدني دائماً مشاركة المعرفة وتطوير مشاريع برمجية خالية من العيوب.</p>
+    
+    <div style="margin: 20px 0; display: flex; justify-content: center; gap: 20px;">
+        <a href="https://www.linkedin.com/in/menna-elshahid" target="_blank" style="color: #0077b5; text-decoration: none; font-size: 24px;">
+            Linked<span style="font-weight: bold;">in</span>
+        </a>
+        <a href="https://youtube.com/@manoonaqa?si=2IhmwAE-5kD_iIhW" target="_blank" style="color: #ff0000; text-decoration: none; font-size: 24px;">
+            YouTube
+        </a>
+    </div>
+
+    <hr style="border: 0; border-top: 1px solid #555; width: 50%; margin: 20px auto;">
+    
+    <p style="font-size: 14px; color: #bbb;">
+        &copy; 2026 جميع الحقوق محفوظة لـ <b>Manoona QA Academy</b> | صُنع بكل فخر بواسطة منة طارق
+    </p>
+</footer>
+
+
+
+ <!--*****************************************************************************-->
+
+<button class="print-btn" onclick="window.print()">Print</button>
+
+</body>
+</html>
